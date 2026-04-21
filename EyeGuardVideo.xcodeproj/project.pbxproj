@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18755BD181E09F549E88267A /* VideoAppCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D74EFF73DA283347AFA1512 /* VideoAppCardView.swift */; };
+		1A0FCE4D0BF78373C896CEC2 /* VisionFaceDistanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C71046A35573CAEFFEC2872 /* VisionFaceDistanceService.swift */; };
+		1B0C509CA0FDD3BDF4E30E83 /* DistanceIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D24B902429CF3F6E27CE9BA /* DistanceIndicatorView.swift */; };
+		1B5695E4EC3C774B1C5ACC6A /* EyeGuardVideoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3430DCA64DCBF19F9F92B76 /* EyeGuardVideoApp.swift */; };
+		1C0E3D3BBF1B707FEACE1D60 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B79168C87DD8C7F55E01CFC /* AppContainer.swift */; };
+		2CDD7EDB2FB947B2A77440E6 /* ViewingZone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11722F38AFADE25A7C8C3497 /* ViewingZone.swift */; };
+		380F05F760CA48758A55ACDF /* Destination.swift in Sources */ = {isa = PBXBuildFile; fileRef = D635CD717E7D9B6BD7442637 /* Destination.swift */; };
+		3851B92C8261BC8B17F39E9A /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30DFFC7C76540251D5B3A36 /* PlayerViewModel.swift */; };
+		4325022BFFB500326FBF835E /* CameraPermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 858CBA82A66563C9274DD177 /* CameraPermissionView.swift */; };
+		5213F6AE6C997C157C551B12 /* WebViewRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD550389E6468CFDD1E1E53C /* WebViewRepresentable.swift */; };
+		6A93DCFF62D6B9122DE68A47 /* VideoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A69BE8A4A12FAF205FF16E89 /* VideoApp.swift */; };
+		732291569BA1B05C1FF95F79 /* DistanceReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69D6B4E915A8887856B92BB2 /* DistanceReading.swift */; };
+		786A97852D9E9C29421817A3 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AE188585C98F017FFDE0AE8 /* SettingsViewModel.swift */; };
+		7B86000DF04C5D8744072705 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C42AE398FF57B60AF56000D7 /* PlayerView.swift */; };
+		7D833D5B7B7B6BD33FE2F149 /* ParentalLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4111D72D355ACFBBD02DC813 /* ParentalLockView.swift */; };
+		818EBE48F478E678D6E02360 /* FaceDistanceServiceFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96DEC832E856FC7A0954E756 /* FaceDistanceServiceFactory.swift */; };
+		83E8E6E84753BC3CD55ED92C /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58A38169C4F8DB12B7EDF8A2 /* AppRouter.swift */; };
+		84189561F9CC6D35DD6BB0A0 /* BlurOverlayManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC9554489FE44DF814CAD76 /* BlurOverlayManager.swift */; };
+		CC39DD01A4A2A0E0914B165A /* VideoApps.json in Resources */ = {isa = PBXBuildFile; fileRef = 11327BDFD36D48987710E4AB /* VideoApps.json */; };
+		DF89E8948E1620CBE3A5D612 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059CAC1DEC1FC24142B4E056 /* HomeView.swift */; };
+		E32990AE2E2C016AF9E0F21F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6ECEEEB79F9E6574F40380E2 /* Assets.xcassets */; };
+		E71090412F8D046E00EEB8A9 /* AppStorePreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E71090402F8D046E00EEB8A9 /* AppStorePreviewView.swift */; };
+		E83672982AA4D9D4F0E7237B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A292469414C74021124DAF80 /* SettingsView.swift */; };
+		EBC003BEC31626E0DCC66A08 /* ARKitFaceDistanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21E99563AF62B9AA2E32819 /* ARKitFaceDistanceService.swift */; };
+		F42344BC92580DED61F20746 /* BlurOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF3FEFBDA1AAA1118120CBB7 /* BlurOverlayView.swift */; };
+		F81EF9CC755D8D7E10DA2EA2 /* FaceDistanceProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B6DA0F824015DCB55528BA /* FaceDistanceProviding.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		059CAC1DEC1FC24142B4E056 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		11327BDFD36D48987710E4AB /* VideoApps.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = VideoApps.json; sourceTree = "<group>"; };
+		11722F38AFADE25A7C8C3497 /* ViewingZone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewingZone.swift; sourceTree = "<group>"; };
+		1AE188585C98F017FFDE0AE8 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		4111D72D355ACFBBD02DC813 /* ParentalLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParentalLockView.swift; sourceTree = "<group>"; };
+		58A38169C4F8DB12B7EDF8A2 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		5FC9554489FE44DF814CAD76 /* BlurOverlayManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurOverlayManager.swift; sourceTree = "<group>"; };
+		66B6DA0F824015DCB55528BA /* FaceDistanceProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceDistanceProviding.swift; sourceTree = "<group>"; };
+		69D6B4E915A8887856B92BB2 /* DistanceReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceReading.swift; sourceTree = "<group>"; };
+		6C71046A35573CAEFFEC2872 /* VisionFaceDistanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionFaceDistanceService.swift; sourceTree = "<group>"; };
+		6D24B902429CF3F6E27CE9BA /* DistanceIndicatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DistanceIndicatorView.swift; sourceTree = "<group>"; };
+		6D74EFF73DA283347AFA1512 /* VideoAppCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoAppCardView.swift; sourceTree = "<group>"; };
+		6ECEEEB79F9E6574F40380E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		858CBA82A66563C9274DD177 /* CameraPermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPermissionView.swift; sourceTree = "<group>"; };
+		96DEC832E856FC7A0954E756 /* FaceDistanceServiceFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FaceDistanceServiceFactory.swift; sourceTree = "<group>"; };
+		9B79168C87DD8C7F55E01CFC /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		A292469414C74021124DAF80 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A3430DCA64DCBF19F9F92B76 /* EyeGuardVideoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EyeGuardVideoApp.swift; sourceTree = "<group>"; };
+		A69BE8A4A12FAF205FF16E89 /* VideoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoApp.swift; sourceTree = "<group>"; };
+		BF3FEFBDA1AAA1118120CBB7 /* BlurOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurOverlayView.swift; sourceTree = "<group>"; };
+		C21E99563AF62B9AA2E32819 /* ARKitFaceDistanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ARKitFaceDistanceService.swift; sourceTree = "<group>"; };
+		C42AE398FF57B60AF56000D7 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
+		D30DFFC7C76540251D5B3A36 /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		D635CD717E7D9B6BD7442637 /* Destination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Destination.swift; sourceTree = "<group>"; };
+		D8086CCF1E493E4577B7E261 /* 護眼影音.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "護眼影音.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E71090402F8D046E00EEB8A9 /* AppStorePreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorePreviewView.swift; sourceTree = "<group>"; };
+		FC06A522264FBDAE03493C79 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FD550389E6468CFDD1E1E53C /* WebViewRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewRepresentable.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		267E6AA71A3A394AE1A3F9E7 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				EA7996F62CDD18EB86E5007D /* Home */,
+				CE8EF0065E12D8F7155A98A2 /* Player */,
+				2A0E096010026040BB056161 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		2A0E096010026040BB056161 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				4111D72D355ACFBBD02DC813 /* ParentalLockView.swift */,
+				A292469414C74021124DAF80 /* SettingsView.swift */,
+				1AE188585C98F017FFDE0AE8 /* SettingsViewModel.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		45781395F4307661F9F9E24E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6ECEEEB79F9E6574F40380E2 /* Assets.xcassets */,
+				11327BDFD36D48987710E4AB /* VideoApps.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		57B678E7B6954C35F668309B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				69D6B4E915A8887856B92BB2 /* DistanceReading.swift */,
+				A69BE8A4A12FAF205FF16E89 /* VideoApp.swift */,
+				11722F38AFADE25A7C8C3497 /* ViewingZone.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7A78D0BE22B5992FF3674E32 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D8086CCF1E493E4577B7E261 /* 護眼影音.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A4EED0255340E90C73930895 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9B79168C87DD8C7F55E01CFC /* AppContainer.swift */,
+				A3430DCA64DCBF19F9F92B76 /* EyeGuardVideoApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B8798E0DBE346EFC55CDC813 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C21E99563AF62B9AA2E32819 /* ARKitFaceDistanceService.swift */,
+				5FC9554489FE44DF814CAD76 /* BlurOverlayManager.swift */,
+				66B6DA0F824015DCB55528BA /* FaceDistanceProviding.swift */,
+				96DEC832E856FC7A0954E756 /* FaceDistanceServiceFactory.swift */,
+				6C71046A35573CAEFFEC2872 /* VisionFaceDistanceService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CE8EF0065E12D8F7155A98A2 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				BF3FEFBDA1AAA1118120CBB7 /* BlurOverlayView.swift */,
+				858CBA82A66563C9274DD177 /* CameraPermissionView.swift */,
+				6D24B902429CF3F6E27CE9BA /* DistanceIndicatorView.swift */,
+				C42AE398FF57B60AF56000D7 /* PlayerView.swift */,
+				D30DFFC7C76540251D5B3A36 /* PlayerViewModel.swift */,
+				FD550389E6468CFDD1E1E53C /* WebViewRepresentable.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		D2DD27170EBA2EDBA56AACF7 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				58A38169C4F8DB12B7EDF8A2 /* AppRouter.swift */,
+				D635CD717E7D9B6BD7442637 /* Destination.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		DCC8EF6FF3253389A1C9A1D0 = {
+			isa = PBXGroup;
+			children = (
+				E9CF0E102653F83B8A2C958F /* EyeGuardVideo */,
+				7A78D0BE22B5992FF3674E32 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E9CF0E102653F83B8A2C958F /* EyeGuardVideo */ = {
+			isa = PBXGroup;
+			children = (
+				FC06A522264FBDAE03493C79 /* Info.plist */,
+				A4EED0255340E90C73930895 /* App */,
+				267E6AA71A3A394AE1A3F9E7 /* Features */,
+				57B678E7B6954C35F668309B /* Models */,
+				D2DD27170EBA2EDBA56AACF7 /* Navigation */,
+				45781395F4307661F9F9E24E /* Resources */,
+				B8798E0DBE346EFC55CDC813 /* Services */,
+			);
+			path = EyeGuardVideo;
+			sourceTree = "<group>";
+		};
+		EA7996F62CDD18EB86E5007D /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				E71090402F8D046E00EEB8A9 /* AppStorePreviewView.swift */,
+				059CAC1DEC1FC24142B4E056 /* HomeView.swift */,
+				6D74EFF73DA283347AFA1512 /* VideoAppCardView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FDBA66204BEBC84F9C5E506D /* EyeGuardVideo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6B85648E00A26A63315B447F /* Build configuration list for PBXNativeTarget "EyeGuardVideo" */;
+			buildPhases = (
+				F766739A22E250A44A3F9D95 /* Sources */,
+				DA3CBF847AE30FDACA079009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EyeGuardVideo;
+			packageProductDependencies = (
+			);
+			productName = EyeGuardVideo;
+			productReference = D8086CCF1E493E4577B7E261 /* 護眼影音.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CCCE977785A62C1DDA26D74 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2630;
+			};
+			buildConfigurationList = A036ABB32EFFE6BFBBF1DD94 /* Build configuration list for PBXProject "EyeGuardVideo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DCC8EF6FF3253389A1C9A1D0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7A78D0BE22B5992FF3674E32 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FDBA66204BEBC84F9C5E506D /* EyeGuardVideo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DA3CBF847AE30FDACA079009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E32990AE2E2C016AF9E0F21F /* Assets.xcassets in Resources */,
+				CC39DD01A4A2A0E0914B165A /* VideoApps.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F766739A22E250A44A3F9D95 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBC003BEC31626E0DCC66A08 /* ARKitFaceDistanceService.swift in Sources */,
+				1C0E3D3BBF1B707FEACE1D60 /* AppContainer.swift in Sources */,
+				83E8E6E84753BC3CD55ED92C /* AppRouter.swift in Sources */,
+				84189561F9CC6D35DD6BB0A0 /* BlurOverlayManager.swift in Sources */,
+				F42344BC92580DED61F20746 /* BlurOverlayView.swift in Sources */,
+				4325022BFFB500326FBF835E /* CameraPermissionView.swift in Sources */,
+				380F05F760CA48758A55ACDF /* Destination.swift in Sources */,
+				1B0C509CA0FDD3BDF4E30E83 /* DistanceIndicatorView.swift in Sources */,
+				732291569BA1B05C1FF95F79 /* DistanceReading.swift in Sources */,
+				1B5695E4EC3C774B1C5ACC6A /* EyeGuardVideoApp.swift in Sources */,
+				F81EF9CC755D8D7E10DA2EA2 /* FaceDistanceProviding.swift in Sources */,
+				818EBE48F478E678D6E02360 /* FaceDistanceServiceFactory.swift in Sources */,
+				DF89E8948E1620CBE3A5D612 /* HomeView.swift in Sources */,
+				7D833D5B7B7B6BD33FE2F149 /* ParentalLockView.swift in Sources */,
+				7B86000DF04C5D8744072705 /* PlayerView.swift in Sources */,
+				3851B92C8261BC8B17F39E9A /* PlayerViewModel.swift in Sources */,
+				E83672982AA4D9D4F0E7237B /* SettingsView.swift in Sources */,
+				786A97852D9E9C29421817A3 /* SettingsViewModel.swift in Sources */,
+				6A93DCFF62D6B9122DE68A47 /* VideoApp.swift in Sources */,
+				18755BD181E09F549E88267A /* VideoAppCardView.swift in Sources */,
+				2CDD7EDB2FB947B2A77440E6 /* ViewingZone.swift in Sources */,
+				1A0FCE4D0BF78373C896CEC2 /* VisionFaceDistanceService.swift in Sources */,
+				5213F6AE6C997C157C551B12 /* WebViewRepresentable.swift in Sources */,
+				E71090412F8D046E00EEB8A9 /* AppStorePreviewView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		31E23B5EAB50EC8D9D669C05 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FC3VC99U4Z;
+				INFOPLIST_FILE = EyeGuardVideo/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "護眼功能需要使用前鏡頭偵測您的臉部距離，保護您的眼睛健康。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yungwei.eyeguardvideo;
+				PRODUCT_NAME = "護眼影音";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6EC49C13134B78F90DBA6F5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = FC3VC99U4Z;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "護眼功能需要使用前鏡頭偵測您的臉部距離，保護您的眼睛健康。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D4215D64C322542D928970A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FC3VC99U4Z;
+				INFOPLIST_FILE = EyeGuardVideo/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "護眼功能需要使用前鏡頭偵測您的臉部距離，保護您的眼睛健康。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yungwei.eyeguardvideo;
+				PRODUCT_NAME = "護眼影音";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E872E0BA7568DBF65FD07EA9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = FC3VC99U4Z;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "護眼功能需要使用前鏡頭偵測您的臉部距離，保護您的眼睛健康。";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6B85648E00A26A63315B447F /* Build configuration list for PBXNativeTarget "EyeGuardVideo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4215D64C322542D928970A8 /* Debug */,
+				31E23B5EAB50EC8D9D669C05 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A036ABB32EFFE6BFBBF1DD94 /* Build configuration list for PBXProject "EyeGuardVideo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EC49C13134B78F90DBA6F5D /* Debug */,
+				E872E0BA7568DBF65FD07EA9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CCCE977785A62C1DDA26D74 /* Project object */;
+}

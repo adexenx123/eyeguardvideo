@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode
+build/
+DerivedData/
+*.xcuserdata
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Archive (太大，不需要放 git)
+*.xcarchive/
+EyeGuardVideo.xcarchive/
+
+# CocoaPods / SPM
+Pods/
+.build/
+
+# Misc
+*.ipa
+*.dSYM.zip
+*.dSYM
